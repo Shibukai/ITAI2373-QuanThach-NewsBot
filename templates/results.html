@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analysis Results - NewsBot 2.0</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Analysis Results</h1>
+      <p>Language: {{ result.language.language }} ({{ result.language.confidence }})</p>
+    </header>
+    <main>
+      <div class="results-section">
+        <h2>Classification &amp; Confidence</h2>
+        <p><strong>Category:</strong> {{ result.classification.category }} ({{ (result.classification.confidence * 100)|round(1) }}%)</p>
+      </div>
+      <div class="results-section">
+        <h2>Sentiment &amp; Bias Check</h2>
+        <p><strong>Sentiment:</strong> {{ result.sentiment.label }} (compound {{ result.sentiment.compound }})</p>
+        <p><strong>Bias Signal Risk:</strong> {{ result.bias_check.bias_risk }}</p>
+      </div>
+      <div class="results-section">
+        <h2>Extractive Summary</h2>
+        <p>{{ result.summary }}</p>
+      </div>
+      <div class="results-section">
+        <h2>Named Entities</h2>
+        <ul>
+          {% for ent in result.entities %}
+            <li><strong>{{ ent.text }}</strong> ({{ ent.label }})</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <a href="/" class="btn btn-primary">Analyze Another Article</a>
+    </main>
+  </div>
+</body>
+</html>

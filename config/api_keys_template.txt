@@ -1,0 +1,7 @@
+# Copy this file to .env or set environment variables before running.
+# Do NOT commit real API keys to GitHub!
+
+KAGGLE_API_TOKEN=your_kaggle_token_here
+OPENAI_API_KEY=optional_openai_key_here
+TRANSLATION_API_KEY=optional_translation_key_here
+FLASK_SECRET_KEY=change-me-to-a-random-string

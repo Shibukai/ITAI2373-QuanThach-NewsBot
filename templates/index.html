@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NewsBot 2.0 Intelligence System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>NewsBot 2.0 Intelligence System</h1>
+      <p>ITAI 2373 Final Project — Quan Thach</p>
+    </header>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="flash-messages">
+          {% for category, message in messages %}
+            <div class="flash-message flash-{{ category }}">{{ message }}</div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+    <main>
+      <div class="analysis-form">
+        <h2>Analyze a News Article</h2>
+        <form action="/analyze" method="POST" id="analysisForm">
+          <div class="form-group">
+            <label for="text">Paste article text (any supported language):</label>
+            <textarea name="text" id="text" placeholder="Paste news article here..." required minlength="20"></textarea>
+            <div class="char-counter"><span id="charCount">0</span> characters</div>
+          </div>
+          <button type="submit" class="analyze-btn">Analyze Article</button>
+        </form>
+      </div>
+    </main>
+    <footer>
+      <p><a href="/about">About this project</a></p>
+    </footer>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

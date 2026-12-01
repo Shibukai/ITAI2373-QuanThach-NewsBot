@@ -1,0 +1,7 @@
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f7fb; color: #1f2937; margin: 0; padding: 20px; }
+.container { max-width: 960px; margin: 0 auto; background: #ffffff; padding: 28px; border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+header { text-align: center; border-bottom: 2px solid #e5e7eb; padding-bottom: 16px; margin-bottom: 24px; }
+textarea { width: 100%; min-height: 180px; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 15px; box-sizing: border-box; }
+.analyze-btn, .btn { background: #1e3a5f; color: #fff; padding: 12px 24px; border: none; border-radius: 6px; cursor: pointer; text-decoration: none; display: inline-block; margin-top: 12px; }
+.results-section { margin-bottom: 20px; padding: 16px; background: #f8fafc; border-left: 4px solid #1e3a5f; border-radius: 6px; }
+.flash-error { background: #fee2e2; color: #991b1b; padding: 10px; border-radius: 6px; margin-bottom: 12px; }
