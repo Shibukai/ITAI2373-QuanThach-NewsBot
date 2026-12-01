@@ -120,7 +120,7 @@ Example Query
 🎥 Video Demonstration
 A walkthrough covering the core NLP pipeline and live system demonstration:
 
-Watch the Project Video
+[Watch the Project Video](https://www.youtube.com/watch?v=OmQSEeGae98&feature=youtu.be)
 
 🧰 Technology Stack
 Python
