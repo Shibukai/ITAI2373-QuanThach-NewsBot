@@ -91,3 +91,50 @@ ITAI2373-QuanThach-NewsBot/
 ├── data/
 │   └── raw/
 └── reports/
+```
+
+🚀 Quick Start
+1. Install Dependencies
+bash
+pip install -r requirements.txt
+2. Download the spaCy Language Model
+bash
+python -m spacy download en_core_web_sm
+3. Run the Test Suite
+bash
+python -m unittest discover -s tests -v
+4. Launch the Web Application
+bash
+python app.py
+The application will then be available through the local Flask server.
+
+🌐 Web Application Routes
+Route	Method	Description
+/	GET	Main web interface
+/analyze	GET/POST	Article analysis page
+/api/analyze	POST	Programmatic article analysis
+/api/query	POST	Natural-language news queries
+Example Query
+“Show me positive technology news about Apple.”
+
+🎥 Video Demonstration
+A walkthrough covering the core NLP pipeline and live system demonstration:
+
+Watch the Project Video
+
+🧰 Technology Stack
+Python
+Flask
+scikit-learn
+NLTK
+spaCy
+VADER Sentiment
+LDA and NMF
+langdetect
+deep-translator
+📚 Attribution
+Author: Quan Thach
+Course: ITAI 2373
+Project: NewsBot Intelligence System 2.0
+
+Built using scikit-learn, NLTK, spaCy, Flask, langdetect, and deep-translator, with AI coding assistance used for refactoring and documentation structure.
